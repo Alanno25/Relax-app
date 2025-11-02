@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- สีพื้นฐาน (อาจมีอยู่แล้ว) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- สีสำหรับ Focus Mode -->
+    <color name="focus_background">#FDF3E9</color> <!-- สีครีมอ่อน -->
+    <color name="focus_card">#F3C9B8</color> <!-- สีส้มอ่อน/ชมพู -->
+    <color name="focus_button">#697B58</color> <!-- สีเขียวเข้ม -->
+    <color name="focus_text_icon">#46352E</color> <!-- สีน้ำตาลเข้ม -->
+    <color name="focus_accent">#E76F51</color> <!-- สีส้มไฟ -->
+    <color name="focus_slider_bg">#F0A990</color> <!-- สีส้มของ slider -->
+
+    <!-- สีสำหรับ Relax Mode -->
+    <color name="relax_background">#D6E3F0</color> <!-- สีฟ้าอ่อน -->
+    <color name="relax_card">#A5B9D8</color> <!-- สีฟ้าอมม่วง -->
+    <color name="relax_button">#697B58</color> <!-- สีเขียวเข้ม (ใช้สีเดียวกับ focus) -->
+    <color name="relax_text_icon">#3E4A59</color> <!-- สีน้ำเงินเข้ม/เทา -->
+    <color name="relax_slider_bg">#889EC5</color> <!-- สีฟ้าของ slider -->
+
+</resources>
